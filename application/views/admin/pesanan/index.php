@@ -22,6 +22,7 @@
                             <th>Layanan</th>
                             <th>Nama Pelanggan</th>
                             <th>Kontak Pelanggan</th>
+                            <th>Alamat Rumah</th>
                             <th>Harga</th>
                             <th>Status</th>
                             <th>Tanggal</th>
@@ -34,12 +35,10 @@
                             <td><?= $no++ ?></td>
                             <td>
                                 <strong><?= $item->nama_layanan ?></strong>
-                                <?php if($item->catatan): ?>
-                                    <br><small class="text-muted">Catatan: <?= substr($item->catatan, 0, 30) ?>...</small>
-                                <?php endif; ?>
                             </td>
                             <td><?= $item->nama_pelanggan ?></td>
                             <td><?= $item->kontak_pelanggan ?></td>
+                            <td><?= $item->alamat_rumah ?></td>
                             <td>Rp <?= number_format($item->harga, 0, ',', '.') ?></td>
                             <td>
                                 <?php

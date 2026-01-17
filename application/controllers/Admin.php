@@ -130,7 +130,7 @@ class Admin extends CI_Controller {
         if ($this->input->post()) {
             $update_data = [
                 'status_pesanan' => $this->input->post('status_pesanan'),
-                'catatan' => $this->input->post('catatan')
+                'alamat_rumah' => $this->input->post('alamat')
             ];
             
             if ($this->Pesanan_model->update($id, $update_data)) {
@@ -156,11 +156,8 @@ class Admin extends CI_Controller {
         if ($this->input->post()) {
             // Data settings website
             $settings_data = [
-                'no_telp' => $this->input->post('no_telp'),
                 'email' => $this->input->post('email'),
                 'instagram' => $this->input->post('instagram'),
-                'facebook' => $this->input->post('facebook'),
-                'linkedin' => $this->input->post('linkedin'),
                 'alamat' => $this->input->post('alamat')
             ];
             $this->Settings_model->update_settings($settings_data);

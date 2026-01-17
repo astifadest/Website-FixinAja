@@ -57,17 +57,18 @@
 
     <div class="header">
         <div class="title"><?php echo isset($settings->site_name) ? $settings->site_name : 'FixinAja'; ?></div>
-        <div class="small">Laporan Pesanan - <?php echo date('d M Y H:i'); ?></div>
+        <div class="small">Laporan Pesanan - <?php echo date('d M Y'); ?></div>
     </div>
 
     <table>
         <thead>
             <tr>
-                <th style="width:40px">No</th>
+                <th class="center">No</th>
                 <th class="center">Tanggal</th>
                 <th class="center">Nama Layanan</th>
                 <th class="center">Nama Pelanggan</th>
                 <th class="center">Kontak</th>
+                <th class="center">Alamat</th>
                 <th class="center">Status</th>
                 <th class="center">Harga</th>
             </tr>
@@ -90,6 +91,7 @@
                     <td class="center"><?php echo htmlspecialchars($p->nama_layanan ?? '-'); ?></td>
                     <td class="center"><?php echo htmlspecialchars($p->nama_pelanggan ?? '-'); ?></td>
                     <td class="center"><?php echo htmlspecialchars($p->kontak_pelanggan ?? '-'); ?></td>
+                     <td class="center"><?php echo htmlspecialchars($p->alamat_rumah ?? '-'); ?></td>
                     <td class="center"><?php echo htmlspecialchars($p->status_pesanan ?? '-'); ?></td>
                     <td class="center"><?php echo number_format($harga, 0, ',', '.'); ?></td>
                 </tr>
@@ -98,7 +100,7 @@
         <tfoot>
             <tr>
                 <td colspan="2" class="center"><strong>Total (Pesanan Selesai)</strong></td>
-                <td colspan="5" class="center"><strong><?php echo number_format($total, 0, ',', '.'); ?></strong></td>
+                <td colspan="6" class="center"><strong><?php echo number_format($total, 0, ',', '.'); ?></strong></td>
             </tr>
         </tfoot>
     </table>

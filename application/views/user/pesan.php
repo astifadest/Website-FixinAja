@@ -36,12 +36,12 @@
             <label for="nama_pelanggan" class="form-label">Nama Lengkap</label>
             <input type="text" name="nama_pelanggan" id="nama_pelanggan" class="form-control" required>
         </div><div class="mb-3">
-            <label for="kontak_pelanggan" class="form-label">Kontak Anda (No HP atau Email)</label>
+            <label for="kontak_pelanggan" class="form-label">Kontak Anda (No.Hp atau Email)</label>
             <input type="text" name="kontak_pelanggan" id="kontak_pelanggan" class="form-control" required>
         </div>
         <div class="mb-3">
-            <label for="catatan" class="form-label">Catatan (opsional)</label>
-            <textarea name="catatan" id="catatan" class="form-control" rows="4"></textarea>
+            <label for="alamat" class="form-label">Alamat Rumah</label>
+            <textarea name="alamat" id="alamat" class="form-control" rows="4"></textarea>
         </div>
         <button type="submit" class="btn btn-primary">Kirim Pesanan</button>
         <a href="<?= base_url('katalog') ?>" class="btn btn-secondary ms-2">Kembali</a>

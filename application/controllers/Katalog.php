@@ -28,7 +28,7 @@ class Katalog extends CI_Controller {
                 'id_katalog' => $id_katalog,
                 'nama_pelanggan' => $this->input->post('nama_pelanggan'),
                 'kontak_pelanggan' => $this->input->post('kontak_pelanggan'),
-                'catatan' => $this->input->post('catatan')
+                'alamat_rumah' => $this->input->post('alamat')
             ];
     
             if ($this->Pesanan_model->create($pesanan_data)) {

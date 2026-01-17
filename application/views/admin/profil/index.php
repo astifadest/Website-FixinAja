@@ -40,11 +40,6 @@
         <div class="col-md-6">
             <h5>Profile Website</h5>
             <div class="mb-3">
-                <label class="form-label">Nomor Telepon</label>
-                <input type="text" class="form-control" name="no_telp" 
-                    value="<?= $settings->no_telp ?? '' ?>">
-            </div>
-            <div class="mb-3">
                 <label class="form-label">Email</label>
                 <input type="email" class="form-control" name="email" 
                     value="<?= $settings->email ?? '' ?>">

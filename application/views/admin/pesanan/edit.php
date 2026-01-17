@@ -28,9 +28,9 @@
                 </div>
                 <div class="col-md-6">
                     <div class="mb-3">
-                        <label class="form-label">Catatan Admin</label>
-                        <textarea class="form-control" name="catatan" rows="5" readonly
-                                  placeholder="Tambahkan catatan untuk pesanan ini..."><?= $pesanan->catatan ?></textarea>
+                        <label class="form-label">Alamat Rumah Customer</label>
+                        <textarea class="form-control" name="alamat" rows="5" readonly
+                                  ><?= $pesanan->alamat_rumah ?></textarea>
                     </div>
                 </div>
             </div>
